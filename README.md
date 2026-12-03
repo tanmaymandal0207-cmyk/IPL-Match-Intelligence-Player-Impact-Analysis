@@ -236,8 +236,7 @@ Release notes are in [CHANGELOG.md](CHANGELOG.md) (current release: v2.0, 9 Oct 
 
 ## Author
 
-**Tanmay Mandal**, Business Analyst · Operations & ERP analytics
-GitHub: [@tanmaymandal0207-cmyk](https://github.com/tanmaymandal0207-cmyk) · LinkedIn: [Tanmay Mandal](https://www.linkedin.com/in/tanmay-mandal-286623247)
+**Tanmay Mandal**, Business Analysis · Operations · ERP · [GitHub](https://github.com/tanmaymandal0207-cmyk) · [LinkedIn](https://www.linkedin.com/in/tanmay-mandal-286623247)
 
 ## © License
 
