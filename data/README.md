@@ -1,5 +1,7 @@
 # Data
 
+[← Back to README](../README.md)
+
 The data is **not stored in this repository**. Download it from Kaggle:
 
 **[IPL Complete Dataset (2008–2024)](https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020)**: `matches.csv` and `deliveries.csv`.
